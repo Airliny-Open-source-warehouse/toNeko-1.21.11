@@ -1,0 +1,17 @@
+{
+  "type": "toneko:neko_aggregator",
+  "key": {
+    "I": "minecraft:snowball",
+    "C": "toneko:catnip"
+  },
+  "pattern": [
+    " C ",
+    " I ",
+    "   "
+  ],
+  "energy": 50.0,
+  "result": {
+    "id": "toneko:energy_bomb",
+    "count": 1
+  }
+}

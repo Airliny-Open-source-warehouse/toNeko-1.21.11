@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NBC",
+    "RRC"
+  ],
+  "key": {
+    "N": "minecraft:nether_wart",
+    "B": "minecraft:blaze_powder",
+    "R": "minecraft:redstone",
+    "C": "toneko:catnip"
+  },
+  "result": {
+    "id": "toneko:lightning_bomb",
+    "count": 2
+  }
+}

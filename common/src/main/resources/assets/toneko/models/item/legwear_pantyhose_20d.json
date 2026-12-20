@@ -1,0 +1,6 @@
+{
+  "parent": "toneko:item/legwear_3d",
+  "textures": {
+    "particle": "toneko:item/legwear_pantyhose"
+  }
+}

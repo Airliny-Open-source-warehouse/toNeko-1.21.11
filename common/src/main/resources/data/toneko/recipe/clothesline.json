@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "P P",
+    "P P"
+  ],
+  "key": {
+    "S": "minecraft:string",
+    "P": "minecraft:stick"
+  },
+  "result": {
+    "id": "toneko:clothesline",
+    "count": 1
+  }
+}

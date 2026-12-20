@@ -1,0 +1,19 @@
+{
+  "type": "toneko:neko_aggregator",
+  "key": {
+    "I": "toneko:neko_ingot",
+    "C": "toneko:catnip",
+    "R": "minecraft:fermented_spider_eye",
+    "P": "minecraft:poppy"
+  },
+  "pattern": [
+    "ICI",
+    "PRP",
+    "ICI"
+  ],
+  "energy": 500.0,
+  "result": {
+    "id": "toneko:deage_treat",
+    "count": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Defense & Despair",
+  "category": "toneko:boss",
+  "icon": "minecraft:totem_of_undying",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Beyond her active skills, Mouflet has passive defense mechanics — and a terrifying $(#FF69B4)near-death self-destruct$(). Don't think you've won just because her HP hits zero... the fight might just be beginning."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Defense Stance",
+      "text": "When Mouflet takes $(#FF69B4)more than 5 damage in a single hit$(), she automatically triggers Defense Stance:$(br2)$(li)Gains $(#FF69B4)Resistance IV$() for 15 seconds — your attacks will barely scratch her$(li)$(#FF69B4)80% Thorns reflection$() — you hit her, you hurt yourself too!$(br2)Strategy: stop attacking for 15 seconds after triggering the stance, or use low-damage rapid attacks to avoid crossing the 5-damage threshold."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Despair State",
+      "text": "The first lethal hit restores wild Mouflet to 50 HP, triggers a power 3.75 explosion and empties nearby hunger bars. She suffers Weakness and loses beneficial effects. If still alive after 20 seconds, she explodes again at power 9."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Surviving Despair",
+      "text": "Take cover and stay away from the edge. If you can bring her below 40 HP during the countdown, you can still save her with a combat contract. Signing cancels the blast. Companions never self-destruct."
+    }
+  ]
+}

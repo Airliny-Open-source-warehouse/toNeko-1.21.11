@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IWW"
+  ],
+  "key": {
+    "I": "#c:nuggets/iron_nuggets",
+    "W": "#c:wool"
+  },
+  "result": {
+    "id": "toneko:neko_tail",
+    "count": 1
+  }
+}

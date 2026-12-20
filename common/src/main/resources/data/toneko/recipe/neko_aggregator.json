@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CNC",
+    "TES",
+    "CIC"
+  ],
+  "key": {
+    "N": "toneko:neko_collector",
+    "C": "toneko:catnip",
+    "E": "minecraft:enchanting_table",
+    "S": "minecraft:smithing_table",
+    "T": "minecraft:crafting_table",
+    "I": "minecraft:iron_block"
+  },
+  "result": {
+    "id": "toneko:neko_aggregator",
+    "count": 1
+  }
+}

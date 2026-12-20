@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BCB"
+  ],
+  "key": {
+    "B": "minecraft:bread",
+    "C": "toneko:catnip"
+  },
+  "result": {
+    "id": "toneko:catnip_sandwich",
+    "count": 1
+  }
+}

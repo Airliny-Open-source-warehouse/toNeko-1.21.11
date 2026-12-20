@@ -1,0 +1,19 @@
+{
+  "type": "toneko:neko_aggregator",
+  "key": {
+    "I": "toneko:neko_diamond",
+    "G": "minecraft:ancient_debris",
+    "N": "toneko:neko_energy_storage_medium",
+    "E": "minecraft:emerald_block"
+  },
+  "pattern": [
+    "EIE",
+    "NGN",
+    "EIE"
+  ],
+  "energy": 150.0,
+  "result": {
+    "id": "toneko:neko_energy_storage_large",
+    "count": 1
+  }
+}

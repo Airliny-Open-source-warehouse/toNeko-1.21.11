@@ -1,0 +1,19 @@
+{
+  "type": "toneko:neko_aggregator",
+  "key": {
+    "I": "toneko:neko_ingot",
+    "D": "toneko:neko_diamond",
+    "T": "minecraft:totem_of_undying",
+    "C": "toneko:neko_energy_storage_large_charged"
+  },
+  "pattern": [
+    "IDI",
+    "TTT",
+    "ICI"
+  ],
+  "energy": 500.0,
+  "result": {
+    "id": "toneko:nine_lives_charm",
+    "count": 1
+  }
+}

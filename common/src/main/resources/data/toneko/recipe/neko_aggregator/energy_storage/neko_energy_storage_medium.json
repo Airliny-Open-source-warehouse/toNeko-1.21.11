@@ -1,0 +1,20 @@
+{
+  "type": "toneko:neko_aggregator",
+  "key": {
+    "I": "toneko:neko_crystal",
+    "G": "minecraft:glowstone_dust",
+    "R": "minecraft:redstone",
+    "N": "toneko:neko_energy_storage_small",
+    "E": "minecraft:ender_eye"
+  },
+  "pattern": [
+    "GIR",
+    "NEN",
+    "RIG"
+  ],
+  "energy": 100.0,
+  "result": {
+    "id": "toneko:neko_energy_storage_medium",
+    "count": 1
+  }
+}

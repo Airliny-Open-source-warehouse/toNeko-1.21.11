@@ -1,0 +1,21 @@
+{
+  "type": "toneko:neko_aggregator",
+  "key": {
+    "I": "toneko:neko_ingot",
+    "D": "toneko:neko_diamond",
+    "L": "toneko:neko_crystal",
+    "C": "toneko:catnip",
+    "R": "minecraft:lightning_rod",
+    "G": "minecraft:glass_bottle"
+  },
+  "pattern": [
+    "IRI",
+    "DGD",
+    "LCL"
+  ],
+  "energy": 1000.0,
+  "result": {
+    "id": "toneko:neko_energy_burst",
+    "count": 1
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "required": true,
+  "package": "org.cneko.toneko.common.mod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+    "client.BedRestBodyMixin",
+    "client.BedRestCameraMixin",
+    "client.BedRestWakeMixin",
+    "client.HallucinationCameraMixin",
+    "client.ChatScreenMixin",
+    "client.ClientLevelAccessor",
+    "client.FirstPersonLeashMixin",
+    "client.PlayerRendererMixin",
+    "client.SoundEngineMixin"
+  ],
+  "mixins": [
+    "AreaEffectCloudMixin",
+    "BlockPlaceMixin",
+    "BrewingStandBlockEntityMixin",
+    "BrewingStandPotionSlotMixin",
+    "CatEntityMixin",
+    "CreeperMixin",
+    "EntityMixin",
+    "FishingHookMixin",
+    "HallucinationProjectileMixin",
+    "LivingEntityMixin",
+    "MushroomPlayerRidingMixin",
+    "PlayerEntityMixin",
+    "PotionBrewingMixin",
+    "ServerLevelMixin",
+    "ServerPlayerEntityMixin",
+    "ThrownSplashPotionMixin",
+    "ZombieMushroomTargetMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "PWP",
+    "PPP"
+  ],
+  "key": {
+    "S": "minecraft:string",
+    "W": "minecraft:white_wool",
+    "P": "minecraft:oak_planks"
+  },
+  "result": {
+    "id": "toneko:legwear_workbench",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "W W"
+  ],
+  "key": {
+    "W": "#c:wool"
+  },
+  "result": {
+    "id": "toneko:neko_ears",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "toneko:neko_aggregator",
+  "key": {
+    "I": "toneko:neko_ingot",
+    "G": "minecraft:gold_ingot",
+    "N": "minecraft:note_block"
+  },
+  "pattern": [
+    "IGI",
+    "GNG",
+    "IGI"
+  ],
+  "energy": 300.0,
+  "result": {
+    "id": "toneko:neko_bell",
+    "count": 1
+  }
+}

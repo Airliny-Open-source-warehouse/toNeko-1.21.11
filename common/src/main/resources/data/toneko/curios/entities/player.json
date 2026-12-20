@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "entities": [
+    "player"
+  ],
+  "slots": [
+    "head",
+    "ears",
+    "back",
+    "tail",
+    "curio",
+    "socks"
+  ]
+}
+

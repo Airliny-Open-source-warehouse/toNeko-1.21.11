@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "III",
+    "PDG"
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "P": "minecraft:piston",
+    "G": "minecraft:gunpowder",
+    "I": "minecraft:iron_ingot",
+    "C": "toneko:catnip"
+  },
+  "result": {
+    "id": "toneko:bazooka",
+    "count": 1
+  }
+}

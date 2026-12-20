@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "IDI",
+    "IEI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "D": "minecraft:diamond_block",
+    "E": "minecraft:elytra"
+  },
+  "result": {
+    "id": "toneko:fly_sword",
+    "count": 1
+  }
+}

@@ -1,0 +1,31 @@
+name: toNeko
+version: '${mod_version}'
+main: org.cneko.toneko.bukkit.ToNeko
+description: 可爱即是正义!
+api-version: '1.21'
+folia-supported: true
+authors:
+  - CrystalNeko
+  - MrHua269/Lora4967
+  - QWERTY770
+  - HappyRespawnanchor
+  - ΗγΤζΡβΒι
+  - homewool
+  - pil0lo
+  - yichifauzi
+  - W.D.Water
+website: https://github.com/CSNeko/toNeko
+dependencies:
+  server:
+    PlaceholderAPI:
+      load: BEFORE
+      required: false
+permissions:
+  command.tonekoadmin:
+    default: op
+  command.toneko:
+    default: true
+  command.neko:
+    default: true
+  command.quirk:
+    default: true

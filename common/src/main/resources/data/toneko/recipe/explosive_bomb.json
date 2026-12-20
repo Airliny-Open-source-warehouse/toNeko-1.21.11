@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGC"
+  ],
+  "key": {
+    "G": "minecraft:gunpowder",
+    "C": "toneko:catnip"
+  },
+  "result": {
+    "id": "toneko:explosive_bomb",
+    "count": 1
+  }
+}

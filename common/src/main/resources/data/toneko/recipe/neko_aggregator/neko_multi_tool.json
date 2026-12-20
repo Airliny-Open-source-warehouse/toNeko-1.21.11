@@ -1,0 +1,22 @@
+{
+  "type": "toneko:neko_aggregator",
+  "key": {
+    "P": "minecraft:diamond_pickaxe",
+    "S": "minecraft:diamond_shovel",
+    "W": "minecraft:diamond_sword",
+    "A": "minecraft:diamond_axe",
+    "I": "toneko:neko_ingot",
+    "C": "toneko:neko_crystal",
+    "R": "toneko:neko_energy_storage_large_charged"
+  },
+  "pattern": [
+    "PCS",
+    "IAI",
+    "WRW"
+  ],
+  "energy": 1000.0,
+  "result": {
+    "id": "toneko:neko_multi_tool",
+    "count": 1
+  }
+}

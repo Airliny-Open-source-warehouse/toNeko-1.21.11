@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "CPC",
+    "CCC"
+  ],
+  "key": {
+    "P": "minecraft:paper",
+    "C": "toneko:catnip"
+  },
+  "result": {
+    "id": "toneko:contract",
+    "count": 1
+  }
+}

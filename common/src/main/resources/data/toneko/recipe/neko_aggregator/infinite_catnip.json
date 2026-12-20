@@ -1,0 +1,19 @@
+{
+  "type": "toneko:neko_aggregator",
+  "key": {
+    "I": "toneko:neko_ingot",
+    "D": "toneko:neko_diamond",
+    "L": "toneko:neko_crystal",
+    "C": "toneko:catnip"
+  },
+  "pattern": [
+    "ICI",
+    "DCD",
+    "LCL"
+  ],
+  "energy": 500.0,
+  "result": {
+    "id": "toneko:infinite_catnip",
+    "count": 1
+  }
+}

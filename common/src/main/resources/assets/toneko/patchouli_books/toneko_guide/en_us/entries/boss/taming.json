@@ -1,0 +1,32 @@
+{
+  "name": "Taming & Pet Mode",
+  "category": "toneko:boss",
+  "icon": "toneko:contract",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(#FF69B4)Peaceful contract$()$(br2)Right-click empty-handed. Pay three cooked cod or salmon in any combination, or haggle her down to one. Offer an amethyst shard to pledge loyalty. Right-click with a contract for 30 levels. Affection starts at 35. She remembers each guest separately. Challenging her resets your progress."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Combat contract",
+      "text": "Reduce her health $(#FF69B4)below 40$(), then right-click with a contract. Signing costs 5 catnip and 30 levels. Affection starts at 10.$(br2)Bring extra catnip. She may steal some in combat and forget what she was doing."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Pet Mode Changes",
+      "text": "Once tamed, Mouflet transforms from boss to companion, with stats greatly adjusted:$(br2)$(li)Attack: 10 → $(#FF69B4)3$() — much less violent now$(li)Size: 2.0 → $(#FF69B4)1.5$() — shrunk a bit but still bigger than normal nekos$(li)Speed: $(#FF69B4)0.12$() — leisurely walks alongside you$(br2)She'll also actively $(#FF69B4)pick up dropped items$() for her owner, like a thoughtful little housekeeper~"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Flying Mount",
+      "text": "Tamed Mouflet can serve as a $(#FF69B4)flying mount$()!$(br2)Controls:$(li)WASD — direction$(li)Mouse — camera/look$(li)Height control — ascend and descend$(br2)Riding a neko boss through the sky — just imagining it is beautiful. And with her broad aerial view, exploring the world becomes much easier and more pleasant~"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Affection System",
+      "text": "Mouflet has an $(#FF69B4)affection rating of 0-100$(), divided into 4 levels. Raising affection requires frequent interaction.$(br2)Interactions unlocked at different affection levels:$(li)$(thing)Nuzzle$() — rubbing her cheek against you$(li)$(thing)Hug$() — an intimate embrace$(li)$(thing)Tsun$() — says no but her body says yes$(li)$(thing)Kiss$() — unlocked at maximum affection$(li)$(thing)Little Devil$() — occasional mischief$(br2)$(#FFB6C1)From boss to tsundere catgirl — who can resist this gap moe?!$()"
+    }
+  ]
+}
